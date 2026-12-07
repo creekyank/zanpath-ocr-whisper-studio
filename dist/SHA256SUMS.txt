@@ -1,0 +1,1 @@
+87ad6943c4294ccbf050b1f9ca5bd91ce908b9de445f735645497b448912808a  Zanpath-OCR-Whisper-Studio-v1.0.0-Windows.zip
